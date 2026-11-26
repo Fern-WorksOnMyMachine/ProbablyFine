@@ -25,7 +25,6 @@ Before running TageR, make sure the following requirements
 are met.
 
 <ul>
-  <li><b>Windows</b> with WPF support.</li>
   <li><b>PowerShell 7</b> installed.</li>
   <li><b>2Pint DeployR</b> with the DeployR.Utility module.</li>
   <li>A valid <b>DeployR Passcode</b>.</li>
@@ -206,7 +205,7 @@ tag, TageR skips that item.
 Before:
 
 <pre>
-Cache Campus, Drivers
+OS, Drivers
 </pre>
 
 Add:
@@ -218,7 +217,7 @@ Production
 After:
 
 <pre>
-Cache Campus, Drivers, Production
+OS, Drivers, Production
 </pre>
 
 <h3>➖ Remove Tags</h3>
@@ -234,7 +233,7 @@ All other tags remain unchanged.
 Before:
 
 <pre>
-Cache Campus, Drivers, Production
+OS, Drivers, Production
 </pre>
 
 Remove:
@@ -246,7 +245,7 @@ Production
 After:
 
 <pre>
-Cache Campus, Drivers
+OS, Drivers
 </pre>
 
 <hr>

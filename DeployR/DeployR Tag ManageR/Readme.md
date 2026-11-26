@@ -47,9 +47,6 @@ $DeployRPasscode = 'ChangeMe'
 <b>Important:</b> The passcode is stored as plain text
 in the script.
 
-Keep your configured script private and never commit
-a real passcode to a public repository.
-
 <h3>2. DeployR PowerShell Module</h3>
 
 TageR uses the official <b>DeployR.Utility</b>

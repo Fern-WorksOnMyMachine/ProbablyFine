@@ -1,3 +1,6 @@
+<img width="1492" height="957" alt="image" src="https://github.com/user-attachments/assets/ee97a243-3600-4f9e-b186-6ca432f357d1" />
+
+
 <h1>🏷️ TageR v2</h1>
 <h3>DeployR Tag ManageR</h3>
 <p><strong>Content tagging, without the chaos. Now with history, direct editing, and portable CSV workflows.</strong></p>

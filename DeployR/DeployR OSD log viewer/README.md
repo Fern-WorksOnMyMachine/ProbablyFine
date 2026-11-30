@@ -1,3 +1,6 @@
+<img width="1865" height="833" alt="image" src="https://github.com/user-attachments/assets/6978f12e-1ebe-45ab-ab9c-63877fa13c5c" />
+
+
 > [!IMPORTANT]
 > **Credit where credit is due!** The original DeployR metrics parsing logic comes from **Johan Arwidmark** and his excellent [`Get-DeployRMetrics.ps1`](https://github.com/DeploymentResearch/DRFiles/blob/master/Scripts/DeployR/Get-DeployRMetrics.ps1) in the DeploymentResearch/DRFiles repository. This project builds on that foundation with a graphical HTML dashboard, additional troubleshooting views, and a little **Microsoft Copilot love**. 😎
 >

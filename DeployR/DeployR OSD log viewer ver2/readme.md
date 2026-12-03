@@ -1,4 +1,6 @@
 <img width="1428" height="590" alt="image" src="https://github.com/user-attachments/assets/1266ce2f-f339-4e34-966c-6f19712a2749" />
+<img width="1434" height="463" alt="image" src="https://github.com/user-attachments/assets/49a8d64c-4932-401d-9c0f-843296368652" />
+
 
 
 # DeployR Incident Analyzer Community Edition

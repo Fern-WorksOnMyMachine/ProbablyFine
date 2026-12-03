@@ -1,3 +1,6 @@
+<img width="1428" height="590" alt="image" src="https://github.com/user-attachments/assets/1266ce2f-f339-4e34-966c-6f19712a2749" />
+
+
 # DeployR Incident Analyzer Community Edition
 
 Independent community troubleshooting tool for 2Pint DeployR. Not affiliated with or supported by 2Pint Software.
